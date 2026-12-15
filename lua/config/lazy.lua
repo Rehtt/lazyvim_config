@@ -21,10 +21,9 @@ require("lazy").setup({
     -- import/override with your plugins
     { import = "lazyvim.plugins.extras.editor.aerial" },
     { import = "lazyvim.plugins.extras.lang.go" },
-    { import = "lazyvim.plugins.extras.ai.supermaven" },
     { import = "lazyvim.plugins.extras.lang.python" },
     { import = "lazyvim.plugins.extras.lang.sql" },
-    { import = "lazyvim.plugins.extras.util.rest" },
+    { import = "lazyvim.plugins.extras.ai.sidekick" },
     { import = "plugins" },
   },
   defaults = {
